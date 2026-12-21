@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/stofancy/SearXNG-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/stofancy/SearXNG-cli/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/stofancy/SearXNG-cli/actions/workflows/codeql.yml/badge.svg)](https://github.com/stofancy/SearXNG-cli/actions/workflows/codeql.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Node.js 20+](https://img.shields.io/badge/Node.js-20%2B-339933.svg)](https://nodejs.org/)
 
 Agent-first command-line client for a self-hosted [SearXNG](https://github.com/searxng/searxng) instance. It connects directly over HTTP, discovers live engine capabilities, selects engines by task, aggregates multiple result pages, and emits stable machine-readable output. No MCP server is required.
@@ -205,4 +205,4 @@ The runtime has zero third-party dependencies. See [CONTRIBUTING.md](CONTRIBUTIN
 
 ## License
 
-[MIT](LICENSE). SearXNG itself is a separate project distributed under AGPL-3.0-or-later.
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). SearXNG itself is a separate project distributed under AGPL-3.0-or-later.

@@ -2,7 +2,7 @@
   "name": "@stofancy/searxng-cli",
   "version": "0.1.0",
   "description": "Agent-first CLI for SearXNG search, research, and web reading",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "searxng",
     "search",
